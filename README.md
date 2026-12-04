@@ -19,7 +19,7 @@ No account, no ads, no internet access. Your data never leaves your phone.
 
 ### Download the APK
 1. Open the [Releases](../../releases) page of this repository.
-2. Download the latest `Cycle-vX.X.apk` on your Android phone.
+2. Download the latest `Cycle-v1.0.apk` on your Android phone.
 3. Tap the file to install. If asked, allow installs from your browser or Files app.
    Play Protect may warn that the app is unrecognized, since it isn't from the Play Store.
 
